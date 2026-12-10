@@ -1,0 +1,18 @@
+# Documentos Word originales (se mantienen las versiones .md en el repositorio)
+*.docx
+~$*.docx
+
+# Visual Studio / .NET
+.vs/
+**/bin/
+**/obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.cache
+
+# Archivos del sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
